@@ -1,0 +1,203 @@
+/* Wallet Page Styles */
+
+.wallet-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(135deg, #2d8659 0%, #1e5a3f 100%);
+}
+
+.wallet-header-section {
+  background: transparent;
+}
+
+.wallet-content {
+  flex: 1;
+  padding: 40px 0;
+}
+
+/* Card Styles */
+.wallet-card {
+  background: white;
+  border: none;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15),
+              0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.wallet-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.2),
+              0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.connect-card {
+  padding: 20px;
+}
+
+/* Title Styles */
+.wallet-title {
+  color: white;
+  font-size: 2.5rem;
+  font-weight: 700;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+  margin-bottom: 10px;
+}
+
+.wallet-subtitle {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 1.2rem;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+/* Wallet Icon Styles */
+.wallet-icon {
+  color: #2d8659;
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.1));
+}
+
+/* Connect Button */
+.connect-title {
+  color: #1e5a3f;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.connect-text {
+  color: #666;
+  font-size: 1rem;
+}
+
+/* Balance Section */
+.balance-section {
+  padding: 10px;
+}
+
+.balance-amount {
+  color: #1e5a3f;
+  font-size: 2rem;
+  font-weight: 700;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+.balance-amount .currency {
+  font-size: 1.2rem;
+  color: #666;
+  font-weight: 500;
+}
+
+/* Tab Buttons */
+.tab-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+/* Form Sections */
+.send-section,
+.receive-section {
+  padding: 10px 0;
+}
+
+.send-section h4,
+.receive-section h4 {
+  color: #1e5a3f;
+  font-weight: 600;
+}
+
+/* Address Display */
+.address-display {
+  background: #f8f9fa;
+  border-radius: 12px;
+  box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.06);
+}
+
+.address-text code {
+  word-break: break-all;
+  color: #1e5a3f;
+  background: white;
+  padding: 12px;
+  border-radius: 8px;
+  display: block;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+/* Wallet Info */
+.wallet-info h5 {
+  color: #1e5a3f;
+  font-weight: 600;
+}
+
+/* Refresh Button */
+.refresh-btn {
+  color: #2d8659;
+  text-decoration: none;
+  padding: 0;
+}
+
+.refresh-btn:hover {
+  color: #1e5a3f;
+}
+
+/* Alert Overrides */
+.wallet-page .alert {
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+/* Button Overrides */
+.wallet-page .btn-primary {
+  background: #2d8659;
+  border-color: #2d8659;
+  font-weight: 500;
+  box-shadow: 0 2px 8px rgba(45, 134, 89, 0.3);
+  transition: all 0.3s ease;
+}
+
+.wallet-page .btn-primary:hover,
+.wallet-page .btn-primary:focus {
+  background: #1e5a3f;
+  border-color: #1e5a3f;
+  box-shadow: 0 4px 12px rgba(30, 90, 63, 0.4);
+  transform: translateY(-1px);
+}
+
+.wallet-page .btn-primary:disabled {
+  background: #6c757d;
+  border-color: #6c757d;
+  box-shadow: none;
+}
+
+.wallet-page .btn-outline-primary {
+  color: #2d8659;
+  border-color: #2d8659;
+  font-weight: 500;
+}
+
+.wallet-page .btn-outline-primary:hover {
+  background: #2d8659;
+  border-color: #2d8659;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .wallet-title {
+    font-size: 2rem;
+  }
+
+  .wallet-subtitle {
+    font-size: 1rem;
+  }
+
+  .balance-amount {
+    font-size: 1.5rem;
+  }
+
+  .tab-buttons {
+    flex-direction: column;
+  }
+
+  .tab-buttons .btn {
+    width: 100%;
+  }
+}
